@@ -37,5 +37,3 @@ The constraint solver returns a feasible route when one is found. It does not ra
 ## Project background
 
 University coursework for GIA04, Knowledge-Based Systems, AC5. The original source code, dataset and Catalan documentation are included.
-
-Projecte en Python per a la planificació de rutes en un graf de carreteres de Catalunya mitjançant A*, CSP i una funció de cost multicriteri.
